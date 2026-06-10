@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Northstar | Let's Build Something Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav container glass-card">
+        <a class="logo" href="index.html">Northstar</a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a class="active" href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+          <a class="btn btn-primary btn-small" href="contact.html">Get in Touch</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section container contact-hero reveal">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h1 class="page-title">Let’s create something remarkable together.</h1>
+          <p class="lede">Share your goals and we’ll help shape a website and brand experience that feels polished, modern, and unforgettable.</p>
+        </div>
+      </section>
+
+      <section class="section container contact-grid reveal">
+        <article class="card glass-card form-card">
+          <h2>Send a message</h2>
+          <form id="contactForm" novalidate>
+            <div class="field-group">
+              <label for="name">Full Name</label>
+              <div class="input-wrap"><i class="fa-solid fa-user"></i><input id="name" name="name" type="text" placeholder="Alex Morgan" /></div>
+              <small class="error-text" data-error-for="name"></small>
+            </div>
+            <div class="field-group">
+              <label for="email">Email Address</label>
+              <div class="input-wrap"><i class="fa-solid fa-envelope"></i><input id="email" name="email" type="email" placeholder="alex@example.com" /></div>
+              <small class="error-text" data-error-for="email"></small>
+            </div>
+            <div class="field-group">
+              <label for="phone">Phone Number</label>
+              <div class="input-wrap"><i class="fa-solid fa-phone"></i><input id="phone" name="phone" type="tel" placeholder="+1 555 123 4567" /></div>
+              <small class="error-text" data-error-for="phone"></small>
+            </div>
+            <div class="field-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrap"><i class="fa-solid fa-tag"></i><input id="subject" name="subject" type="text" placeholder="Website redesign" /></div>
+              <small class="error-text" data-error-for="subject"></small>
+            </div>
+            <div class="field-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap"><i class="fa-solid fa-message"></i><textarea id="message" name="message" rows="5" placeholder="Tell us about the project..."></textarea></div>
+              <small class="error-text" data-error-for="message"></small>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn">Send Inquiry</button>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+        </article>
+
+        <aside class="card glass-card info-card">
+          <h2>Contact details</h2>
+          <ul class="info-list">
+            <li><i class="fa-solid fa-location-dot"></i><span>VVISM, Thumukunta</span></li>
+            <li><i class="fa-solid fa-phone"></i><span>9392069322</span></li>
+            <li><i class="fa-solid fa-envelope"></i><span>vasantjv2005@gmail.com</span></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="section container reveal">
+        <article class="card glass-card map-card">
+          <h2>Interactive map</h2>
+          <p>We work with founders and visionary teams across the globe. This location highlights our creative HQ and client collaboration hub.</p>
+          <div class="map-placeholder">
+            <i class="fa-solid fa-location-crosshairs"></i>
+            <span>New York Creative Hub</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><a class="logo" href="index.html">Northstar</a><p>Elegant design systems, strong storytelling, and digital experiences built to stand out.</p></div>
+        <div><h3>Explore</h3><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+        <div><h3>Follow</h3><div class="social-links"><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-linkedin"></i></a><a href="#"><i class="fa-brands fa-x-twitter"></i></a></div></div>
+      </div>
+      <p class="copyright">© 2026 Northstar Studio. All rights reserved.</p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+    <script src="script.js"></script>
+  </body>
+</html>
